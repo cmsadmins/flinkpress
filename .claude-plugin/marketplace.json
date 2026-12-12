@@ -1,0 +1,15 @@
+{
+	"name": "flinkpress",
+	"description": "The Flinkpress plugin: WordPress sites on Flinkpress, built and changed by your own AI agent.",
+	"owner": {
+		"name": "CMS ADMINS",
+		"url": "https://flinkpress.com"
+	},
+	"plugins": [
+		{
+			"name": "flinkpress",
+			"source": "./",
+			"description": "Build, change and look after WordPress sites on Flinkpress with your own AI agent."
+		}
+	]
+}

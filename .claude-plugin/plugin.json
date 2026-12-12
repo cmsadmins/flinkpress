@@ -1,0 +1,30 @@
+{
+	"name": "flinkpress",
+	"displayName": "Flinkpress",
+	"version": "0.1.4",
+	"description": "Build, change and look after WordPress sites on Flinkpress with your own AI agent. Connects to the Flinkpress server with OAuth and loads its skills.",
+	"author": {
+		"name": "CMS ADMINS",
+		"url": "https://flinkpress.com"
+	},
+	"homepage": "https://flinkpress.com",
+	"repository": "https://github.com/cmsadmins/flinkpress",
+	"license": "GPL-2.0-or-later",
+	"keywords": [
+		"wordpress",
+		"website",
+		"hosting",
+		"mcp",
+		"leitvia"
+	],
+	"icon": "./assets/icon.png",
+	"documentationUrl": "https://flinkpress.com/docs/",
+	"supportUrl": "https://flinkpress.com/support/",
+	"privacyPolicyUrl": "https://flinkpress.com/privacy-policy/",
+	"termsOfServiceUrl": "https://flinkpress.com/terms/",
+	"network": {
+		"hosts": [
+			"flinkpress.com"
+		]
+	}
+}

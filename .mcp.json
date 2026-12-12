@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"flinkpress": {
+			"type": "http",
+			"url": "https://flinkpress.com/mcp"
+		}
+	}
+}

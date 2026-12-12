@@ -1,0 +1,45 @@
+{
+	"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+	"name": "flinkpress",
+	"version": "0.1.4",
+	"description": "Build, change and look after WordPress sites on Flinkpress with your own AI agent. Connects to the Flinkpress server with OAuth and loads its skills.",
+	"author": {
+		"name": "CMS ADMINS",
+		"url": "https://flinkpress.com"
+	},
+	"homepage": "https://flinkpress.com",
+	"repository": "https://github.com/cmsadmins/flinkpress",
+	"license": "GPL-2.0-or-later",
+	"keywords": [
+		"wordpress",
+		"website",
+		"hosting",
+		"mcp",
+		"leitvia"
+	],
+	"extensions": {
+		"com.openai": {
+			"interface": {
+				"displayName": "Flinkpress",
+				"shortDescription": "Build and run WordPress sites on Flinkpress",
+				"longDescription": "Flinkpress hosts WordPress sites in Germany and lets your AI agent do the work. Create a private draft site, build it with the Leitvia skills, change texts, images and the look, restore a backup, connect a domain and publish. You sign in with your Flinkpress account; the plugin loads the current skills from the Flinkpress server.",
+				"developerName": "CMS ADMINS",
+				"category": "Productivity",
+				"capabilities": [
+					"Read",
+					"Write"
+				],
+				"websiteURL": "https://flinkpress.com",
+				"privacyPolicyURL": "https://flinkpress.com/privacy-policy/",
+				"termsOfServiceURL": "https://flinkpress.com/terms/",
+				"defaultPrompt": [
+					"Show me my Flinkpress sites and what to do next."
+				],
+				"brandColor": "#006A85",
+				"logo": "./assets/icon.png",
+				"composerIcon": "./assets/icon.png"
+			},
+			"onboardingSkill": "./skills/flinkpress-start/SKILL.md"
+		}
+	}
+}

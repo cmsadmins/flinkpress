@@ -1,0 +1,21 @@
+{
+	"$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+	"mcpServers": {
+		"flinkpress": {
+			"type": "streamable-http",
+			"url": "https://flinkpress.com/mcp",
+			"extensions": {
+				"com.openai": {
+					"auth": {
+						"type": "oauth",
+						"authorizationUrl": "https://flinkpress.com/account/connect/?flinkpress_authorize=1",
+						"tokenUrl": "https://flinkpress.com/wp-json/flinkpress/v1/oauth/token",
+						"client": {
+							"mode": "cimd"
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"description": "Tells the agent the first step with Flinkpress and how to sign in.",
+	"hooks": {
+		"SessionStart": [
+			{
+				"hooks": [
+					{
+						"type": "command",
+						"command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"Flinkpress plugin: the sites of this person live on Flinkpress, reached through the MCP server flinkpress. When the person asks about Flinkpress or a website: Call sites_list and name each site in one sentence: title, address, private draft or published. Without a site, load the skill flinkpress-start. Otherwise ask what to do, unless the person said it already: build a new site (skill flinkpress-start), change texts, images, pages, the menu or the look of a site (flinkpress-edit), undo a change, backups, domain or export (flinkpress-care), publish (flinkpress-golive). Load the skill with skill_load and follow it. If the flinkpress tools are missing, the person signs in: /mcp, pick plugin:flinkpress:flinkpress, Authenticate. Never ask for a password.\"}}'",
+						"timeout": 10
+					}
+				]
+			}
+		]
+	}
+}
