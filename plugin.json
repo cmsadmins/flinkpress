@@ -1,7 +1,7 @@
 {
 	"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
 	"name": "flinkpress",
-	"version": "0.1.19",
+	"version": "0.1.20",
 	"description": "Build, change and look after WordPress sites on Flinkpress with your own AI agent. Connects to the Flinkpress server with OAuth and loads its skills.",
 	"author": {
 		"name": "CMS ADMINS",
