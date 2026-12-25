@@ -30,6 +30,8 @@ codex plugin marketplace add cmsadmins/flinkpress
 
 Then open `/plugins` in Codex, pick Flinkpress, install it and sign in when asked. If you skipped the sign-in, run `codex mcp login flinkpress`.
 
+Codex answers `Auth required` when it cannot keep the sign-in in the keyring of your system. Set `mcp_oauth_credentials_store = "file"` in `~/.codex/config.toml`, then run `codex mcp logout flinkpress` and `codex mcp login flinkpress`.
+
 ## Getting started
 
 Ask your agent: "Show me my Flinkpress sites and what to do next." It lists your sites and offers the next step.

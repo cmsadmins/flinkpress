@@ -1,7 +1,7 @@
 {
 	"name": "flinkpress",
 	"displayName": "Flinkpress",
-	"version": "0.1.26",
+	"version": "0.1.29",
 	"description": "Build, change and look after WordPress sites on Flinkpress with your own AI agent. Connects to the Flinkpress server with OAuth and loads its skills.",
 	"author": {
 		"name": "CMS ADMINS",
