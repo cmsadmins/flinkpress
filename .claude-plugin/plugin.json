@@ -1,7 +1,7 @@
 {
 	"name": "flinkpress",
 	"displayName": "Flinkpress",
-	"version": "0.1.31",
+	"version": "0.1.32",
 	"description": "Build, change and look after WordPress sites on Flinkpress with your own AI agent. Connects to the Flinkpress server with OAuth and loads its skills.",
 	"author": {
 		"name": "CMS ADMINS",
@@ -18,7 +18,7 @@
 		"leitvia"
 	],
 	"icon": "./assets/icon.png",
-	"documentationUrl": "https://flinkpress.com/docs/",
+	"documentationUrl": "https://flinkpress.com/docs/connect/claude-code-and-codex/",
 	"supportUrl": "https://flinkpress.com/support/",
 	"privacyPolicyUrl": "https://flinkpress.com/privacy-policy/",
 	"termsOfServiceUrl": "https://flinkpress.com/terms/",
