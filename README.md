@@ -47,7 +47,9 @@ Ask your agent: "Show me my Flinkpress sites and what to do next." It lists your
 | `flinkpress-care` | Restore points, backups, exports, stage, domain and updates. |
 | `flinkpress-golive` | Publishing a site, plans and add-ons. |
 
-The skills in this plugin are short starters. Each one loads the current text from the Flinkpress server with the tool `skill_load`, so you always get the latest version without updating the plugin.
+The skills in this plugin are short starters. Each one loads the current text from the Flinkpress server with the tool `skill_load`, so you always get the latest version without updating the plugin. If a skill changes while you work, the next answer of the server tells your agent to load it again.
+
+The plugin itself changes rarely. To let Claude Code update it on its own, run `/plugin`, open Marketplaces, choose `flinkpress` and turn on auto-update.
 
 In Claude Code the plugin also adds a session start hook. It prints a short note on the first step and on signing in. It makes no network request.
 
